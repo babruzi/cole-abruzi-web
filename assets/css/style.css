@@ -281,6 +281,19 @@ section.block.alt {
   background: var(--white);
 }
 
+.page-banner {
+  margin-bottom: 28px;
+}
+
+.page-banner img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
 .section-title {
   text-align: left;
   margin-bottom: 28px;
