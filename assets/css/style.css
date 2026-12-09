@@ -442,6 +442,13 @@ tbody tr:nth-child(even) {
   opacity: 0.6;
 }
 
+.instagram-embed {
+  padding: 16px;
+  background: var(--navy);
+  display: flex;
+  justify-content: center;
+}
+
 .video-meta {
   padding: 14px 18px;
 }
