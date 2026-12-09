@@ -282,14 +282,15 @@ section.block.alt {
 }
 
 .page-banner {
+  display: flex;
+  justify-content: center;
   margin-bottom: 28px;
 }
 
 .page-banner img {
   width: 100%;
-  max-height: 360px;
-  object-fit: cover;
-  object-position: center 20%;
+  max-width: 420px;
+  height: auto;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
 }
